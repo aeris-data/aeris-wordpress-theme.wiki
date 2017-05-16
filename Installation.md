@@ -3,7 +3,7 @@ une fois GitHub Updater installé, allez dans les settings de l'extension.
 * Extension / GitHub Updater / settings 
 * **ou** Réglages / gitHub Updater
 
-screenshot "Install theme"
+![install theme github updater](https://raw.githubusercontent.com/aeris-data/aeris-wordpress-theme/master/docs/github-updater-settings-screenshot.png)
 
 Une fois le thème installé, activez le.
 
