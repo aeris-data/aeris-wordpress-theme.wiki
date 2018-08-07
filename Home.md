@@ -1,5 +1,7 @@
 # Thème Aeris pour Wordpress
 
+## Installation
+
 * [[Pré-requis : installation de GitHub updater|Pré-requis]]
 * [[Installation du thème|Installation]]
 
