@@ -1,7 +1,7 @@
 # Thème Aeris pour Wordpress
 
-Développement sous licence Creative Commons, CC-by-nc-sa.  
-https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr 
+## Licence Creative Commons, CC-by-nc-sa. 
+> https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr 
 
 
 ## Installation
