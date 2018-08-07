@@ -9,8 +9,6 @@ une fois GitHub Updater installé, allez dans les settings de l'extension.
 
 **Repository branch :** master
 
-![install theme github updater](https://raw.githubusercontent.com/aeris-data/aeris-wordpress-theme/master/docs/github-updater-settings-screenshot.png)
-
 Une fois le thème installé, activez le.
 
 ## Dysfonctionnement rencontré "parfois" avec GitHub Updater...
