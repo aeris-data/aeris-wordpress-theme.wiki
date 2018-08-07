@@ -1,5 +1,5 @@
 # Configuration de GitHub Updater
-une fois GitHub Updater installé, allez dans les settings de l'extension. 
+[[une fois GitHub Updater installé|Pré-requis]], allez dans les settings de l'extension. 
 * Extension / GitHub Updater / settings 
 * **ou** Réglages / gitHub Updater
 
