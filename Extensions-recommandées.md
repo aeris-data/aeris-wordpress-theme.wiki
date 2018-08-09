@@ -14,7 +14,7 @@ Exemples : * https://www.aeris-data.fr/teams/comite-scientifique/
 
 ### Sedoo iFrame plugin
 Plugin d'ajout d'iframe. ciblage possible de pages spécifiques de l'iframe via variables GET  
-https://github.com/sedoo/sedoo-wppl-iframe
+https://github.com/sedoo/sedoo-wppl-iframe  
 Exemples : 
 * https://indaaf.obs-mip.fr/database/
 * https://www4.obs-mip.fr/parcs/database/?editDatsId=13
