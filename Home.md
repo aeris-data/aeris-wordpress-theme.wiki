@@ -9,6 +9,10 @@
 * [[Pré-requis : installation de GitHub updater|Pré-requis]]
 * [[Installation du thème|Installation]]
 
+## Extensions recommandées
+[Page wiki](Extensions-recommandées)
+
+
 ## Documentation
 [https://wordpress.aeris-data.fr/](https://wordpress.aeris-data.fr/)
 
